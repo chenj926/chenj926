@@ -1,6 +1,6 @@
 {
   "username": "chenj926",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "scope": "Owned public non-fork repositories, default branches; configured repositories excluded.",
   "excluded_repositories": [
     "chenj926",
@@ -1137,12 +1137,12 @@
     },
     {
       "date": "2026-08-10",
-      "level": 3,
+      "level": 2,
       "count": 21
     },
     {
       "date": "2026-08-11",
-      "level": 2,
+      "level": 1,
       "count": 11
     },
     {
@@ -1547,7 +1547,7 @@
     },
     {
       "date": "2026-10-31",
-      "level": 4,
+      "level": 3,
       "count": 32
     },
     {
@@ -1562,7 +1562,7 @@
     },
     {
       "date": "2026-11-03",
-      "level": 4,
+      "level": 3,
       "count": 33
     },
     {
@@ -1572,7 +1572,7 @@
     },
     {
       "date": "2026-11-05",
-      "level": 2,
+      "level": 1,
       "count": 11
     },
     {
@@ -1582,12 +1582,12 @@
     },
     {
       "date": "2026-11-07",
-      "level": 4,
+      "level": 3,
       "count": 32
     },
     {
       "date": "2026-11-08",
-      "level": 3,
+      "level": 2,
       "count": 23
     },
     {
@@ -1627,7 +1627,7 @@
     },
     {
       "date": "2026-11-16",
-      "level": 4,
+      "level": 3,
       "count": 34
     },
     {
@@ -1662,7 +1662,7 @@
     },
     {
       "date": "2026-11-23",
-      "level": 4,
+      "level": 3,
       "count": 33
     },
     {
@@ -1692,7 +1692,7 @@
     },
     {
       "date": "2026-11-29",
-      "level": 3,
+      "level": 2,
       "count": 21
     },
     {
@@ -1712,7 +1712,7 @@
     },
     {
       "date": "2026-12-03",
-      "level": 4,
+      "level": 3,
       "count": 32
     },
     {
@@ -1832,12 +1832,17 @@
     },
     {
       "date": "2026-12-27",
-      "level": 0,
-      "count": 0
+      "level": 3,
+      "count": 29
+    },
+    {
+      "date": "2026-12-28",
+      "level": 4,
+      "count": 46
     }
   ],
   "languages": {
-    "Python": 7198471,
+    "Python": 8517117,
     "Java": 1481875,
     "JavaScript": 545441,
     "CSS": 358234,
@@ -2093,6 +2098,14 @@
       "repository": "chenj926/Impact-of-Background-Darkness-on-Reading-Time",
       "source_bytes": {
         "R": 3086
+      },
+      "github_notebook_bytes": 0,
+      "notebooks": []
+    },
+    {
+      "repository": "chenj926/industrial-audit_convrec-agent",
+      "source_bytes": {
+        "Python": 1318646
       },
       "github_notebook_bytes": 0,
       "notebooks": []
