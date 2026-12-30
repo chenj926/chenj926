@@ -1,6 +1,6 @@
 {
   "username": "chenj926",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "scope": "Owned public non-fork repositories, default branches; configured repositories excluded.",
   "excluded_repositories": [
     "chenj926",
@@ -1842,12 +1842,17 @@
     },
     {
       "date": "2026-12-29",
-      "level": 0,
-      "count": 0
+      "level": 3,
+      "count": 26
+    },
+    {
+      "date": "2026-12-30",
+      "level": 3,
+      "count": 31
     }
   ],
   "languages": {
-    "Python": 8517117,
+    "Python": 8031281,
     "Java": 1481875,
     "JavaScript": 545441,
     "CSS": 358234,
@@ -2110,7 +2115,7 @@
     {
       "repository": "chenj926/industrial-audit_convrec-agent",
       "source_bytes": {
-        "Python": 1318646
+        "Python": 832810
       },
       "github_notebook_bytes": 0,
       "notebooks": []
